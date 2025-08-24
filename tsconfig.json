@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2020", // more modern JS output
+    "module": "esnext", // OK if you're using "type": "module"
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true // optional: helps with JSON imports
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}

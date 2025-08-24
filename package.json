@@ -1,0 +1,36 @@
+{
+  "name": "mindful_afica_api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "watch": "tsc --watch",
+    "dev": "nodemon dist/index.js",
+    "start": "node dist/index.js",
+    "start:prod": "NODE_ENV=production node dist/index.js",
+    "build": "tsc"
+  },
+  "keywords": [
+    "api",
+    "therapist api",
+    "mindful",
+    "africa",
+    "nodejs",
+    "express"
+  ],
+  "author": "Michky",
+  "license": "ISC",
+  "description": "API for mindful africa",
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "mysql": "^2.18.1",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.25"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.15",
+    "typescript": "^5.8.3"
+  }
+}
